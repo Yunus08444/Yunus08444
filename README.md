@@ -21,7 +21,3 @@ Also college coursework: ML projects (`ML-Project-*`) and operating systems labs
 ### Stack
 
 Python, Django, DRF, Flask, pandas, scikit-learn, Node.js / NestJS, Flutter (basic), Docker, Git, Linux (WSL)
-
-### Contacts
-
-<!-- add Telegram / LinkedIn / email here -->
