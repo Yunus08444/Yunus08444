@@ -6,16 +6,22 @@ Looking for a junior / intern backend position.
 
 ### Projects
 
-**Qadam Market** — catalog for my dad's wholesale business (workwear, shoes). Django, admin panel, product pages. Still working on it.
+**[PolyglotJoy](https://github.com/Yunus08444/PolyglotJoy)** — language learning app, made with a friend. Flutter client + Django REST backend: JWT auth with token refresh, lessons, tests, user stats and profiles.
 
-**ML Capstone** — classification pipeline with tests (pytest). Best result was Logistic Regression, F1 ~0.96.
+**[2D multiplayer game](https://github.com/Yunus08444/among-us-clone)** — team project, something like Among Us. Phaser 3 + Node.js + Socket.IO. I'm team lead, ~10 people, we work through PRs and sprints.
 
-**2D multiplayer game** — team project, something like Among Us. I'm team lead, ~10 people, we work through PRs and sprints.
+**[House Price Prediction](https://github.com/Yunus08444/House_Price_Prediction)** — Flask web app that predicts house prices with Linear Regression.
 
-**NestJS + Docker** — small backend app, mainly to learn how containers work.
+**[RL Gridworld](https://github.com/Yunus08444/agent_ai)** — agent learns to get through a maze with Q-Learning.
 
-**memsim** — memory allocation simulation for OS course (first fit, best fit, worst fit, buddy).
+**Qadam Market** — catalog for my dad's wholesale business (workwear, shoes). Django, admin panel, product pages. Still working on it, will upload soon.
+
+Also college coursework: ML projects (`ML-Project-*`) and operating systems labs (`OS-Project-*`).
 
 ### Stack
 
-Python, Django, pandas, scikit-learn, Node.js / NestJS, Docker, Git, Linux (WSL)
+Python, Django, DRF, Flask, pandas, scikit-learn, Node.js / NestJS, Flutter (basic), Docker, Git, Linux (WSL)
+
+### Contacts
+
+<!-- add Telegram / LinkedIn / email here -->
